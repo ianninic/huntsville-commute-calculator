@@ -1,0 +1,72 @@
+{
+ "hospital": {
+  "q": "Huntsville Hospital, 101 Sivley Road",
+  "lat": 34.7205286,
+  "lon": -86.5809968,
+  "osm": "way/1512790188",
+  "display": "Huntsville Hospital, 101, Sivley Road Southwest, Medical District, Longwood, Huntsville, Madison County, Alabama, 35801, United States"
+ },
+ "airport": {
+  "q": "Huntsville International Airport",
+  "lat": 34.647108,
+  "lon": -86.7750132,
+  "osm": "way/61499572",
+  "display": "Huntsville International Airport, Glenn Hearn Boulevard Southwest, Huntsville, Madison County, Alabama, 35813, United States"
+ },
+ "mtm": {
+  "q": "Mazda Toyota Manufacturing",
+  "lat": 34.6816315,
+  "lon": -86.8456873,
+  "osm": "relation/19827795",
+  "display": "Mazda Toyota Manufacturing USA, Huntsville, Limestone County, Alabama, United States"
+ },
+ "blue": {
+  "q": "Blue Origin, Huntsville",
+  "lat": 34.6517164,
+  "lon": -86.7613652,
+  "osm": "way/56862893",
+  "display": "Blue Origin, Wall Triana Highway, Huntsville, Madison County, Alabama, 35756, United States"
+ },
+ "ula": {
+  "q": "United Launch Alliance, Decatur",
+  "lat": 34.6303692,
+  "lon": -87.0752294,
+  "osm": "way/683370242",
+  "display": "United Launch Alliance, Decatur Way, Morgan County, Alabama, 35673, United States"
+ },
+ "crestwood": {
+  "q": "Crestwood Medical Center, Huntsville",
+  "lat": 34.694121,
+  "lon": -86.5727494,
+  "osm": "way/511160328",
+  "display": "Crestwood Medical Center, 1, Hospital Drive Southwest, Fleming Meadows, Huntsville, Madison County, Alabama, 35801, United States"
+ },
+ "uah": {
+  "q": "University of Alabama in Huntsville",
+  "lat": 34.7257273,
+  "lon": -86.6409329,
+  "osm": "relation/18502556",
+  "display": "University of Alabama in Huntsville, 301, Sparkman Drive Northwest, Summit Place, Huntsville, Madison County, Alabama, 35899, United States"
+ },
+ "adtran": {
+  "q": "Adtran, Huntsville",
+  "lat": 34.7254031,
+  "lon": -86.679096,
+  "osm": "way/407719779",
+  "display": "Adtran, 901, Explorer Boulevard Northwest, Huntsville, Madison County, Alabama, 35806, United States"
+ },
+ "toyota": {
+  "q": "Toyota Motor Manufacturing Alabama",
+  "lat": 34.8299507,
+  "lon": -86.638795,
+  "osm": "way/801402634",
+  "display": "Toyota Motor Manufacturing, 1, Innovation Drive, Huntsville, Madison County, Alabama, 35810, United States"
+ },
+ "polaris": {
+  "q": "Polaris, Huntsville",
+  "lat": 34.6523378,
+  "lon": -86.85293,
+  "osm": "relation/19801034",
+  "display": "Polaris Industries, Greenbrier Parkway, Huntsville, Limestone County, Alabama, 35615, United States"
+ }
+}

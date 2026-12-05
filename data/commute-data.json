@@ -1,0 +1,1787 @@
+{
+ "generated": "2026-10-16T06:04-05:00",
+ "method": "OSRM Table API (router.project-osrm.org, car profile, OpenStreetMap data, (c) OpenStreetMap contributors, ODbL). Free-flow drive estimates with no live or historical traffic. Origins are one reference point per area (Nominatim geocode); gates are OSM military=checkpoint nodes.",
+ "gates": [
+  {
+   "id": "gate9",
+   "label": "Gate 9, Rideout Road (main gate, 24/7)",
+   "lat": 34.6859872,
+   "lon": -86.6720757,
+   "osm": "node/13165813001",
+   "hours": "Open 24/7. Visitor Control Center on the way in, 7 a.m. to 3 p.m. Mon to Fri, closed federal holidays.",
+   "group": "Redstone Arsenal gates"
+  },
+  {
+   "id": "gate1",
+   "label": "Gate 1, Martin Road East",
+   "lat": 34.6577766,
+   "lon": -86.6067048,
+   "osm": "node/13166019051",
+   "hours": "Opens 5:30 a.m.; outbound only 1:30 to 9 p.m., Mon to Fri; closed federal holidays.",
+   "group": "Redstone Arsenal gates"
+  },
+  {
+   "id": "gate3",
+   "label": "Gate 3, Redstone Road",
+   "lat": 34.6171571,
+   "lon": -86.588944,
+   "osm": "node/13166004517",
+   "hours": "5:30 a.m. to 1:30 p.m., then outbound only 1:30 to 9 p.m., Mon to Fri; closed federal holidays.",
+   "group": "Redstone Arsenal gates"
+  },
+  {
+   "id": "gate7",
+   "label": "Gate 7, Martin Road West",
+   "lat": 34.6450887,
+   "lon": -86.7118247,
+   "osm": "node/5381074381",
+   "hours": "5:30 a.m. to 1:30 p.m., then outbound only 1:30 to 9 p.m., Mon to Fri; closed federal holidays.",
+   "group": "Redstone Arsenal gates"
+  },
+  {
+   "id": "gate8",
+   "label": "Gate 8, Goss Road",
+   "lat": 34.6984077,
+   "lon": -86.6291365,
+   "osm": "node/13165967726",
+   "hours": "1:45 to 9 p.m. Mon to Fri; 5:30 a.m. to 9 p.m. Sat and Sun.",
+   "group": "Redstone Arsenal gates"
+  },
+  {
+   "id": "gate10",
+   "label": "Gate 10, Patton Road",
+   "lat": 34.6856291,
+   "lon": -86.627803,
+   "osm": "node/12471823151",
+   "hours": "5:30 a.m. to 9 p.m., Mon to Fri; closed federal holidays.",
+   "group": "Redstone Arsenal gates"
+  },
+  {
+   "id": "nasa",
+   "label": "NASA Marshall Space Flight Center (via Gate 9)",
+   "lat": 34.6859872,
+   "lon": -86.6720757,
+   "osm": "node/13165813001",
+   "hours": "Open 24/7. Visitor Control Center on the way in, 7 a.m. to 3 p.m. Mon to Fri, closed federal holidays. Time shown is to Gate 9; add the drive on post to your building.",
+   "group": "Redstone Arsenal gates",
+   "address": "Marshall is on Redstone Arsenal; routed to Gate 9, Rideout Road",
+   "source": "NASA, Visit Marshall Space Flight Center: https://www.nasa.gov/marshall/visit-marshall-space-flight-center/ (directs approved visitors to the Gate 9 Visitor Center on Rideout Road). Chamber 2026 list: NASA/MSFC 7,000, within the Redstone total."
+  },
+  {
+   "id": "crp",
+   "label": "Cummings Research Park",
+   "group": "Major employers",
+   "lat": 34.725833,
+   "lon": -86.6835471,
+   "osm": "relation/18502557",
+   "hours": "",
+   "address": "Cummings Research Park, Huntsville (one central point)",
+   "source": "https://cummingsresearchpark.com/about/"
+  },
+  {
+   "id": "hsvhosp",
+   "label": "Huntsville Hospital (main campus)",
+   "group": "Medical",
+   "lat": 34.7205286,
+   "lon": -86.5809968,
+   "osm": "way/1512790188",
+   "hours": "",
+   "address": "101 Sivley Rd SW, Huntsville",
+   "source": "Huntsville/Madison County Chamber, 2026 Leading Employers (July 2026): https://asmartplace.com/wp-content/uploads/2026/07/Leading-Employers-July-2026.pdf (12,508)"
+  },
+  {
+   "id": "crestwood",
+   "label": "Crestwood Medical Center",
+   "group": "Medical",
+   "lat": 34.694121,
+   "lon": -86.5727494,
+   "osm": "way/511160328",
+   "hours": "",
+   "address": "1 Hospital Dr SW, Huntsville",
+   "source": "Huntsville/Madison County Chamber, 2026 Leading Employers (July 2026): https://asmartplace.com/wp-content/uploads/2026/07/Leading-Employers-July-2026.pdf (1,501)"
+  },
+  {
+   "id": "airport",
+   "label": "Huntsville International Airport",
+   "group": "Travel and downtown",
+   "lat": 34.647108,
+   "lon": -86.7750132,
+   "osm": "way/61499572",
+   "hours": "",
+   "address": "1000 Glenn Hearn Blvd SW, Huntsville",
+   "source": "OSM way/61499572"
+  },
+  {
+   "id": "downtown",
+   "label": "Downtown Huntsville",
+   "group": "Travel and downtown",
+   "lat": 34.729847,
+   "lon": -86.5859011,
+   "osm": "relation/110673",
+   "hours": "",
+   "address": "Courthouse square area",
+   "source": "OSM"
+  },
+  {
+   "id": "mtm",
+   "label": "Mazda Toyota Manufacturing (Limestone County)",
+   "group": "Major employers",
+   "lat": 34.6816315,
+   "lon": -86.8456873,
+   "osm": "relation/19827795",
+   "hours": "",
+   "address": "Mazda Toyota plant, Huntsville (Limestone County)",
+   "source": "Huntsville/Madison County Chamber, 2026 Leading Employers (July 2026): https://asmartplace.com/wp-content/uploads/2026/07/Leading-Employers-July-2026.pdf (4,000)"
+  },
+  {
+   "id": "toyota",
+   "label": "Toyota Alabama engine plant (North Huntsville)",
+   "group": "Major employers",
+   "lat": 34.8299507,
+   "lon": -86.638795,
+   "osm": "way/801402634",
+   "hours": "",
+   "address": "1 Innovation Dr, Huntsville 35810 (per OSM)",
+   "source": "Huntsville/Madison County Chamber, 2026 Leading Employers (July 2026): https://asmartplace.com/wp-content/uploads/2026/07/Leading-Employers-July-2026.pdf (2,400)"
+  },
+  {
+   "id": "polaris",
+   "label": "Polaris (Huntsville plant)",
+   "group": "Major employers",
+   "lat": 34.6523378,
+   "lon": -86.85293,
+   "osm": "relation/19801034",
+   "hours": "",
+   "address": "Greenbrier Pkwy, Huntsville (Limestone County)",
+   "source": "Huntsville/Madison County Chamber, 2026 Leading Employers (July 2026): https://asmartplace.com/wp-content/uploads/2026/07/Leading-Employers-July-2026.pdf (1,932)"
+  },
+  {
+   "id": "blue",
+   "label": "Blue Origin engine factory",
+   "group": "Major employers",
+   "lat": 34.6517164,
+   "lon": -86.7613652,
+   "osm": "way/56862893",
+   "hours": "",
+   "address": "Wall Triana Hwy, Huntsville",
+   "source": "Huntsville/Madison County Chamber, 2026 Leading Employers (July 2026): https://asmartplace.com/wp-content/uploads/2026/07/Leading-Employers-July-2026.pdf (1,600)"
+  },
+  {
+   "id": "ula",
+   "label": "ULA rocket factory, Decatur",
+   "group": "Major employers",
+   "lat": 34.6303692,
+   "lon": -87.0752294,
+   "osm": "way/683370242",
+   "hours": "",
+   "address": "Decatur Way, Decatur (Morgan County)",
+   "source": "ULA Decatur facility, OSM way/683370242; outside Madison County list"
+  },
+  {
+   "id": "uah",
+   "label": "University of Alabama in Huntsville",
+   "group": "Major employers",
+   "lat": 34.7257273,
+   "lon": -86.6409329,
+   "osm": "relation/18502556",
+   "hours": "",
+   "address": "301 Sparkman Dr NW, Huntsville",
+   "source": "Huntsville/Madison County Chamber, 2026 Leading Employers (July 2026): https://asmartplace.com/wp-content/uploads/2026/07/Leading-Employers-July-2026.pdf (2,082)"
+  },
+  {
+   "id": "hudson",
+   "label": "HudsonAlpha Institute for Biotechnology",
+   "group": "Major employers",
+   "lat": 34.724138,
+   "lon": -86.69005,
+   "osm": "way/407734632",
+   "hours": "",
+   "address": "601 Genome Way NW, Huntsville",
+   "source": "HudsonAlpha public address; not on Chamber top list"
+  },
+  {
+   "id": "adtran",
+   "label": "Adtran headquarters",
+   "group": "Major employers",
+   "lat": 34.7254031,
+   "lon": -86.679096,
+   "osm": "way/407719779",
+   "hours": "",
+   "address": "901 Explorer Blvd NW, Huntsville",
+   "source": "Adtran HQ public address; not on Chamber top list"
+  }
+ ],
+ "gate_hours_source": "https://home.army.mil/redstone/about/Garrison/DES/physical-security/access-control (checked Oct 15, 2026)",
+ "rows": [
+  {
+   "name": "Downtown Huntsville",
+   "group": "Area",
+   "origin": {
+    "query": "Huntsville, Madison County, Alabama",
+    "lat": 34.729847,
+    "lon": -86.5859011,
+    "osm": "relation/110673",
+    "display": "Huntsville, Madison County, Alabama, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 11,
+     "miles": 7.6
+    },
+    "gate1": {
+     "minutes": 19,
+     "miles": 10.1
+    },
+    "gate3": {
+     "minutes": 17,
+     "miles": 9.4
+    },
+    "gate7": {
+     "minutes": 19,
+     "miles": 12.2
+    },
+    "gate8": {
+     "minutes": 9,
+     "miles": 4.9
+    },
+    "gate10": {
+     "minutes": 10,
+     "miles": 5.7
+    },
+    "crp": {
+     "minutes": 13,
+     "miles": 8.6
+    },
+    "hsvhosp": {
+     "minutes": 2,
+     "miles": 0.9
+    },
+    "crestwood": {
+     "minutes": 7,
+     "miles": 3.0
+    },
+    "airport": {
+     "minutes": 18,
+     "miles": 13.9
+    },
+    "downtown": {
+     "minutes": 0,
+     "miles": 0.0
+    },
+    "mtm": {
+     "minutes": 27,
+     "miles": 18.7
+    },
+    "toyota": {
+     "minutes": 20,
+     "miles": 9.5
+    },
+    "polaris": {
+     "minutes": 23,
+     "miles": 18.1
+    },
+    "blue": {
+     "minutes": 20,
+     "miles": 13.4
+    },
+    "ula": {
+     "minutes": 43,
+     "miles": 32.1
+    },
+    "uah": {
+     "minutes": 8,
+     "miles": 5.0
+    },
+    "hudson": {
+     "minutes": 13,
+     "miles": 8.4
+    },
+    "adtran": {
+     "minutes": 12,
+     "miles": 8.2
+    },
+    "nasa": {
+     "minutes": 11,
+     "miles": 7.6
+    }
+   }
+  },
+  {
+   "name": "South Huntsville",
+   "group": "Area",
+   "origin": {
+    "query": "Grissom High School, Huntsville, Alabama",
+    "lat": 34.6423389,
+    "lon": -86.5763951,
+    "osm": "relation/18498994",
+    "display": "Virgil I. Grissom High School, Meadowbrook Drive Southwest, Hillwood, Huntsville, Madison County, Alabama, 35803, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 21,
+     "miles": 12.7
+    },
+    "gate1": {
+     "minutes": 19,
+     "miles": 8.7
+    },
+    "gate3": {
+     "minutes": 5,
+     "miles": 2.4
+    },
+    "gate7": {
+     "minutes": 26,
+     "miles": 12.8
+    },
+    "gate8": {
+     "minutes": 15,
+     "miles": 7.5
+    },
+    "gate10": {
+     "minutes": 16,
+     "miles": 8.3
+    },
+    "crp": {
+     "minutes": 23,
+     "miles": 13.7
+    },
+    "hsvhosp": {
+     "minutes": 13,
+     "miles": 7.0
+    },
+    "crestwood": {
+     "minutes": 11,
+     "miles": 4.8
+    },
+    "airport": {
+     "minutes": 28,
+     "miles": 18.9
+    },
+    "downtown": {
+     "minutes": 14,
+     "miles": 7.5
+    },
+    "mtm": {
+     "minutes": 37,
+     "miles": 23.8
+    },
+    "toyota": {
+     "minutes": 30,
+     "miles": 15.8
+    },
+    "polaris": {
+     "minutes": 33,
+     "miles": 23.1
+    },
+    "blue": {
+     "minutes": 30,
+     "miles": 18.5
+    },
+    "ula": {
+     "minutes": 53,
+     "miles": 37.1
+    },
+    "uah": {
+     "minutes": 19,
+     "miles": 10.1
+    },
+    "hudson": {
+     "minutes": 24,
+     "miles": 13.4
+    },
+    "adtran": {
+     "minutes": 23,
+     "miles": 13.2
+    },
+    "nasa": {
+     "minutes": 21,
+     "miles": 12.7
+    }
+   }
+  },
+  {
+   "name": "Hampton Cove",
+   "group": "Area",
+   "origin": {
+    "query": "Hampton Cove Center, Huntsville",
+    "lat": 34.6588837,
+    "lon": -86.4816604,
+    "osm": "relation/18362175",
+    "display": "Hampton Cove Center, Huntsville"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 24,
+     "miles": 14.9
+    },
+    "gate1": {
+     "minutes": 31,
+     "miles": 16.9
+    },
+    "gate3": {
+     "minutes": 21,
+     "miles": 10.9
+    },
+    "gate7": {
+     "minutes": 31,
+     "miles": 19.5
+    },
+    "gate8": {
+     "minutes": 21,
+     "miles": 11.7
+    },
+    "gate10": {
+     "minutes": 22,
+     "miles": 12.5
+    },
+    "crp": {
+     "minutes": 26,
+     "miles": 15.9
+    },
+    "hsvhosp": {
+     "minutes": 13,
+     "miles": 8.0
+    },
+    "crestwood": {
+     "minutes": 15,
+     "miles": 7.6
+    },
+    "airport": {
+     "minutes": 31,
+     "miles": 21.2
+    },
+    "downtown": {
+     "minutes": 15,
+     "miles": 8.7
+    },
+    "mtm": {
+     "minutes": 40,
+     "miles": 26.0
+    },
+    "toyota": {
+     "minutes": 33,
+     "miles": 18.1
+    },
+    "polaris": {
+     "minutes": 36,
+     "miles": 25.4
+    },
+    "blue": {
+     "minutes": 33,
+     "miles": 20.8
+    },
+    "ula": {
+     "minutes": 56,
+     "miles": 39.4
+    },
+    "uah": {
+     "minutes": 21,
+     "miles": 12.4
+    },
+    "hudson": {
+     "minutes": 26,
+     "miles": 15.7
+    },
+    "adtran": {
+     "minutes": 25,
+     "miles": 15.5
+    },
+    "nasa": {
+     "minutes": 24,
+     "miles": 14.9
+    }
+   }
+  },
+  {
+   "name": "Madison",
+   "group": "Area",
+   "origin": {
+    "query": "Madison City Hall, 100 Hughes Rd",
+    "lat": 34.7009668,
+    "lon": -86.7430313,
+    "osm": "",
+    "display": "Madison City Hall, 100 Hughes Road, Madison"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 12,
+     "miles": 6.8
+    },
+    "gate1": {
+     "minutes": 23,
+     "miles": 12.2
+    },
+    "gate3": {
+     "minutes": 29,
+     "miles": 19.2
+    },
+    "gate7": {
+     "minutes": 11,
+     "miles": 6.1
+    },
+    "gate8": {
+     "minutes": 15,
+     "miles": 9.7
+    },
+    "gate10": {
+     "minutes": 16,
+     "miles": 10.4
+    },
+    "crp": {
+     "minutes": 10,
+     "miles": 4.7
+    },
+    "hsvhosp": {
+     "minutes": 17,
+     "miles": 11.7
+    },
+    "crestwood": {
+     "minutes": 21,
+     "miles": 13.8
+    },
+    "airport": {
+     "minutes": 10,
+     "miles": 5.5
+    },
+    "downtown": {
+     "minutes": 16,
+     "miles": 11.3
+    },
+    "mtm": {
+     "minutes": 17,
+     "miles": 8.8
+    },
+    "toyota": {
+     "minutes": 24,
+     "miles": 14.1
+    },
+    "polaris": {
+     "minutes": 16,
+     "miles": 9.7
+    },
+    "blue": {
+     "minutes": 10,
+     "miles": 4.8
+    },
+    "ula": {
+     "minutes": 35,
+     "miles": 23.7
+    },
+    "uah": {
+     "minutes": 14,
+     "miles": 8.1
+    },
+    "hudson": {
+     "minutes": 10,
+     "miles": 4.6
+    },
+    "adtran": {
+     "minutes": 12,
+     "miles": 5.3
+    },
+    "nasa": {
+     "minutes": 12,
+     "miles": 6.8
+    }
+   }
+  },
+  {
+   "name": "Harvest",
+   "group": "Area",
+   "origin": {
+    "query": "Harvest, Alabama",
+    "lat": 34.8558725,
+    "lon": -86.7491214,
+    "osm": "relation/17036801",
+    "display": "Harvest, Madison County, Alabama, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 20,
+     "miles": 14.8
+    },
+    "gate1": {
+     "minutes": 31,
+     "miles": 20.6
+    },
+    "gate3": {
+     "minutes": 36,
+     "miles": 23.0
+    },
+    "gate7": {
+     "minutes": 28,
+     "miles": 19.5
+    },
+    "gate8": {
+     "minutes": 23,
+     "miles": 14.6
+    },
+    "gate10": {
+     "minutes": 24,
+     "miles": 15.4
+    },
+    "crp": {
+     "minutes": 18,
+     "miles": 12.8
+    },
+    "hsvhosp": {
+     "minutes": 25,
+     "miles": 15.5
+    },
+    "crestwood": {
+     "minutes": 29,
+     "miles": 17.6
+    },
+    "airport": {
+     "minutes": 27,
+     "miles": 21.2
+    },
+    "downtown": {
+     "minutes": 23,
+     "miles": 14.6
+    },
+    "mtm": {
+     "minutes": 33,
+     "miles": 17.7
+    },
+    "toyota": {
+     "minutes": 18,
+     "miles": 11.3
+    },
+    "polaris": {
+     "minutes": 33,
+     "miles": 25.4
+    },
+    "blue": {
+     "minutes": 28,
+     "miles": 14.6
+    },
+    "ula": {
+     "minutes": 52,
+     "miles": 39.4
+    },
+    "uah": {
+     "minutes": 21,
+     "miles": 13.7
+    },
+    "hudson": {
+     "minutes": 19,
+     "miles": 13.2
+    },
+    "adtran": {
+     "minutes": 17,
+     "miles": 12.4
+    },
+    "nasa": {
+     "minutes": 20,
+     "miles": 14.8
+    }
+   }
+  },
+  {
+   "name": "Toney",
+   "group": "Area",
+   "origin": {
+    "query": "Toney, Alabama",
+    "lat": 34.8981438,
+    "lon": -86.7335699,
+    "osm": "node/153568522",
+    "display": "Toney, Madison County, Alabama, 35773, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 21,
+     "miles": 16.0
+    },
+    "gate1": {
+     "minutes": 33,
+     "miles": 21.8
+    },
+    "gate3": {
+     "minutes": 38,
+     "miles": 24.2
+    },
+    "gate7": {
+     "minutes": 30,
+     "miles": 20.7
+    },
+    "gate8": {
+     "minutes": 24,
+     "miles": 15.8
+    },
+    "gate10": {
+     "minutes": 25,
+     "miles": 16.6
+    },
+    "crp": {
+     "minutes": 20,
+     "miles": 14.0
+    },
+    "hsvhosp": {
+     "minutes": 26,
+     "miles": 16.6
+    },
+    "crestwood": {
+     "minutes": 30,
+     "miles": 18.7
+    },
+    "airport": {
+     "minutes": 29,
+     "miles": 22.4
+    },
+    "downtown": {
+     "minutes": 25,
+     "miles": 15.8
+    },
+    "mtm": {
+     "minutes": 38,
+     "miles": 27.2
+    },
+    "toyota": {
+     "minutes": 19,
+     "miles": 9.9
+    },
+    "polaris": {
+     "minutes": 34,
+     "miles": 26.6
+    },
+    "blue": {
+     "minutes": 31,
+     "miles": 21.9
+    },
+    "ula": {
+     "minutes": 54,
+     "miles": 40.6
+    },
+    "uah": {
+     "minutes": 22,
+     "miles": 14.8
+    },
+    "hudson": {
+     "minutes": 20,
+     "miles": 14.4
+    },
+    "adtran": {
+     "minutes": 19,
+     "miles": 13.5
+    },
+    "nasa": {
+     "minutes": 21,
+     "miles": 16.0
+    }
+   }
+  },
+  {
+   "name": "Hazel Green",
+   "group": "Area",
+   "origin": {
+    "query": "Hazel Green, Alabama",
+    "lat": 34.9264338,
+    "lon": -86.5667594,
+    "osm": "relation/17036840",
+    "display": "Hazel Green, Madison County, Alabama, 35750, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 28,
+     "miles": 20.3
+    },
+    "gate1": {
+     "minutes": 35,
+     "miles": 22.8
+    },
+    "gate3": {
+     "minutes": 34,
+     "miles": 23.3
+    },
+    "gate7": {
+     "minutes": 35,
+     "miles": 24.9
+    },
+    "gate8": {
+     "minutes": 26,
+     "miles": 17.7
+    },
+    "gate10": {
+     "minutes": 27,
+     "miles": 18.4
+    },
+    "crp": {
+     "minutes": 27,
+     "miles": 19.6
+    },
+    "hsvhosp": {
+     "minutes": 22,
+     "miles": 15.8
+    },
+    "crestwood": {
+     "minutes": 27,
+     "miles": 17.9
+    },
+    "airport": {
+     "minutes": 35,
+     "miles": 26.6
+    },
+    "downtown": {
+     "minutes": 21,
+     "miles": 14.4
+    },
+    "mtm": {
+     "minutes": 44,
+     "miles": 31.4
+    },
+    "toyota": {
+     "minutes": 20,
+     "miles": 12.5
+    },
+    "polaris": {
+     "minutes": 40,
+     "miles": 30.8
+    },
+    "blue": {
+     "minutes": 37,
+     "miles": 26.2
+    },
+    "ula": {
+     "minutes": 59,
+     "miles": 44.8
+    },
+    "uah": {
+     "minutes": 25,
+     "miles": 17.8
+    },
+    "hudson": {
+     "minutes": 28,
+     "miles": 19.9
+    },
+    "adtran": {
+     "minutes": 27,
+     "miles": 19.1
+    },
+    "nasa": {
+     "minutes": 28,
+     "miles": 20.3
+    }
+   }
+  },
+  {
+   "name": "Meridianville",
+   "group": "Area",
+   "origin": {
+    "query": "Meridianville, Alabama",
+    "lat": 34.8703223,
+    "lon": -86.5713609,
+    "osm": "relation/17042382",
+    "display": "Meridianville, Madison County, Alabama, 35759, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 21,
+     "miles": 16.1
+    },
+    "gate1": {
+     "minutes": 29,
+     "miles": 18.6
+    },
+    "gate3": {
+     "minutes": 28,
+     "miles": 19.1
+    },
+    "gate7": {
+     "minutes": 29,
+     "miles": 20.7
+    },
+    "gate8": {
+     "minutes": 19,
+     "miles": 13.4
+    },
+    "gate10": {
+     "minutes": 20,
+     "miles": 14.2
+    },
+    "crp": {
+     "minutes": 21,
+     "miles": 15.3
+    },
+    "hsvhosp": {
+     "minutes": 16,
+     "miles": 11.5
+    },
+    "crestwood": {
+     "minutes": 20,
+     "miles": 13.6
+    },
+    "airport": {
+     "minutes": 28,
+     "miles": 22.3
+    },
+    "downtown": {
+     "minutes": 14,
+     "miles": 10.2
+    },
+    "mtm": {
+     "minutes": 37,
+     "miles": 27.2
+    },
+    "toyota": {
+     "minutes": 14,
+     "miles": 8.2
+    },
+    "polaris": {
+     "minutes": 33,
+     "miles": 26.6
+    },
+    "blue": {
+     "minutes": 30,
+     "miles": 21.9
+    },
+    "ula": {
+     "minutes": 53,
+     "miles": 40.5
+    },
+    "uah": {
+     "minutes": 19,
+     "miles": 13.5
+    },
+    "hudson": {
+     "minutes": 22,
+     "miles": 15.7
+    },
+    "adtran": {
+     "minutes": 20,
+     "miles": 14.8
+    },
+    "nasa": {
+     "minutes": 21,
+     "miles": 16.1
+    }
+   }
+  },
+  {
+   "name": "New Market",
+   "group": "Area",
+   "origin": {
+    "query": "New Market, Alabama",
+    "lat": 34.895762,
+    "lon": -86.4150422,
+    "osm": "relation/17043147",
+    "display": "New Market, Madison County, Alabama, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 38,
+     "miles": 24.1
+    },
+    "gate1": {
+     "minutes": 45,
+     "miles": 26.6
+    },
+    "gate3": {
+     "minutes": 46,
+     "miles": 27.2
+    },
+    "gate7": {
+     "minutes": 45,
+     "miles": 28.7
+    },
+    "gate8": {
+     "minutes": 36,
+     "miles": 21.4
+    },
+    "gate10": {
+     "minutes": 37,
+     "miles": 22.2
+    },
+    "crp": {
+     "minutes": 40,
+     "miles": 25.1
+    },
+    "hsvhosp": {
+     "minutes": 32,
+     "miles": 18.7
+    },
+    "crestwood": {
+     "minutes": 37,
+     "miles": 20.4
+    },
+    "airport": {
+     "minutes": 45,
+     "miles": 30.3
+    },
+    "downtown": {
+     "minutes": 30,
+     "miles": 17.8
+    },
+    "mtm": {
+     "minutes": 54,
+     "miles": 35.2
+    },
+    "toyota": {
+     "minutes": 38,
+     "miles": 20.1
+    },
+    "polaris": {
+     "minutes": 50,
+     "miles": 34.6
+    },
+    "blue": {
+     "minutes": 47,
+     "miles": 29.9
+    },
+    "ula": {
+     "minutes": 69,
+     "miles": 48.5
+    },
+    "uah": {
+     "minutes": 35,
+     "miles": 21.5
+    },
+    "hudson": {
+     "minutes": 40,
+     "miles": 24.8
+    },
+    "adtran": {
+     "minutes": 39,
+     "miles": 24.6
+    },
+    "nasa": {
+     "minutes": 38,
+     "miles": 24.1
+    }
+   }
+  },
+  {
+   "name": "Brownsboro",
+   "group": "Area",
+   "origin": {
+    "query": "Brownsboro, Alabama",
+    "lat": 34.7492568,
+    "lon": -86.443044,
+    "osm": "node/153384789",
+    "display": "Brownsboro, Madison County, Alabama, 35748, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 22,
+     "miles": 16.9
+    },
+    "gate1": {
+     "minutes": 29,
+     "miles": 19.4
+    },
+    "gate3": {
+     "minutes": 29,
+     "miles": 20.0
+    },
+    "gate7": {
+     "minutes": 29,
+     "miles": 21.5
+    },
+    "gate8": {
+     "minutes": 19,
+     "miles": 14.2
+    },
+    "gate10": {
+     "minutes": 20,
+     "miles": 15.0
+    },
+    "crp": {
+     "minutes": 24,
+     "miles": 17.9
+    },
+    "hsvhosp": {
+     "minutes": 16,
+     "miles": 11.6
+    },
+    "crestwood": {
+     "minutes": 21,
+     "miles": 13.2
+    },
+    "airport": {
+     "minutes": 28,
+     "miles": 23.1
+    },
+    "downtown": {
+     "minutes": 14,
+     "miles": 10.6
+    },
+    "mtm": {
+     "minutes": 37,
+     "miles": 28.0
+    },
+    "toyota": {
+     "minutes": 28,
+     "miles": 16.3
+    },
+    "polaris": {
+     "minutes": 34,
+     "miles": 27.4
+    },
+    "blue": {
+     "minutes": 30,
+     "miles": 22.7
+    },
+    "ula": {
+     "minutes": 53,
+     "miles": 41.4
+    },
+    "uah": {
+     "minutes": 19,
+     "miles": 14.3
+    },
+    "hudson": {
+     "minutes": 24,
+     "miles": 17.6
+    },
+    "adtran": {
+     "minutes": 23,
+     "miles": 17.4
+    },
+    "nasa": {
+     "minutes": 22,
+     "miles": 16.9
+    }
+   }
+  },
+  {
+   "name": "Owens Cross Roads",
+   "group": "Area",
+   "origin": {
+    "query": "Owens Cross Roads, Alabama",
+    "lat": 34.5881461,
+    "lon": -86.4588768,
+    "osm": "relation/110640",
+    "display": "Owens Cross Roads, Madison County, Alabama, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 31,
+     "miles": 20.7
+    },
+    "gate1": {
+     "minutes": 38,
+     "miles": 22.7
+    },
+    "gate3": {
+     "minutes": 28,
+     "miles": 16.6
+    },
+    "gate7": {
+     "minutes": 39,
+     "miles": 25.3
+    },
+    "gate8": {
+     "minutes": 28,
+     "miles": 17.5
+    },
+    "gate10": {
+     "minutes": 29,
+     "miles": 18.3
+    },
+    "crp": {
+     "minutes": 33,
+     "miles": 21.7
+    },
+    "hsvhosp": {
+     "minutes": 20,
+     "miles": 13.7
+    },
+    "crestwood": {
+     "minutes": 23,
+     "miles": 13.3
+    },
+    "airport": {
+     "minutes": 38,
+     "miles": 27.0
+    },
+    "downtown": {
+     "minutes": 22,
+     "miles": 14.5
+    },
+    "mtm": {
+     "minutes": 47,
+     "miles": 31.8
+    },
+    "toyota": {
+     "minutes": 40,
+     "miles": 23.8
+    },
+    "polaris": {
+     "minutes": 43,
+     "miles": 31.2
+    },
+    "blue": {
+     "minutes": 40,
+     "miles": 26.5
+    },
+    "ula": {
+     "minutes": 63,
+     "miles": 45.2
+    },
+    "uah": {
+     "minutes": 28,
+     "miles": 18.1
+    },
+    "hudson": {
+     "minutes": 33,
+     "miles": 21.4
+    },
+    "adtran": {
+     "minutes": 32,
+     "miles": 21.2
+    },
+    "nasa": {
+     "minutes": 31,
+     "miles": 20.7
+    }
+   }
+  },
+  {
+   "name": "Athens",
+   "group": "Area",
+   "origin": {
+    "query": "Athens, Limestone County, Alabama",
+    "lat": 34.8045487,
+    "lon": -86.9711698,
+    "osm": "relation/110976",
+    "display": "Athens, Limestone County, Alabama, 35613, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 33,
+     "miles": 22.7
+    },
+    "gate1": {
+     "minutes": 45,
+     "miles": 28.5
+    },
+    "gate3": {
+     "minutes": 51,
+     "miles": 32.8
+    },
+    "gate7": {
+     "minutes": 36,
+     "miles": 27.0
+    },
+    "gate8": {
+     "minutes": 37,
+     "miles": 24.1
+    },
+    "gate10": {
+     "minutes": 38,
+     "miles": 24.8
+    },
+    "crp": {
+     "minutes": 31,
+     "miles": 20.0
+    },
+    "hsvhosp": {
+     "minutes": 39,
+     "miles": 25.3
+    },
+    "crestwood": {
+     "minutes": 43,
+     "miles": 27.4
+    },
+    "airport": {
+     "minutes": 30,
+     "miles": 23.5
+    },
+    "downtown": {
+     "minutes": 38,
+     "miles": 24.4
+    },
+    "mtm": {
+     "minutes": 23,
+     "miles": 13.5
+    },
+    "toyota": {
+     "minutes": 40,
+     "miles": 25.4
+    },
+    "polaris": {
+     "minutes": 25,
+     "miles": 15.2
+    },
+    "blue": {
+     "minutes": 33,
+     "miles": 23.8
+    },
+    "ula": {
+     "minutes": 34,
+     "miles": 21.5
+    },
+    "uah": {
+     "minutes": 33,
+     "miles": 21.4
+    },
+    "hudson": {
+     "minutes": 31,
+     "miles": 19.5
+    },
+    "adtran": {
+     "minutes": 31,
+     "miles": 20.3
+    },
+    "nasa": {
+     "minutes": 33,
+     "miles": 22.7
+    }
+   }
+  },
+  {
+   "name": "Brier Fork Crossing",
+   "group": "Our community",
+   "origin": {
+    "query": "Riverton Road near Mill Springs (approx; public directions: Winchester Rd E, left on Riverton Rd, left on Mill Springs)",
+    "lat": 34.8228797,
+    "lon": -86.4854537,
+    "osm": "way/1059057293",
+    "display": "Riverton Road, Madison County, AL 35811 (approximate community entrance)"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 23,
+     "miles": 16.0
+    },
+    "gate1": {
+     "minutes": 31,
+     "miles": 18.5
+    },
+    "gate3": {
+     "minutes": 31,
+     "miles": 19.1
+    },
+    "gate7": {
+     "minutes": 31,
+     "miles": 20.6
+    },
+    "gate8": {
+     "minutes": 21,
+     "miles": 13.3
+    },
+    "gate10": {
+     "minutes": 22,
+     "miles": 14.1
+    },
+    "crp": {
+     "minutes": 25,
+     "miles": 17.0
+    },
+    "hsvhosp": {
+     "minutes": 17,
+     "miles": 10.7
+    },
+    "crestwood": {
+     "minutes": 22,
+     "miles": 12.3
+    },
+    "airport": {
+     "minutes": 30,
+     "miles": 22.2
+    },
+    "downtown": {
+     "minutes": 15,
+     "miles": 9.7
+    },
+    "mtm": {
+     "minutes": 39,
+     "miles": 27.1
+    },
+    "toyota": {
+     "minutes": 23,
+     "miles": 12.0
+    },
+    "polaris": {
+     "minutes": 35,
+     "miles": 26.5
+    },
+    "blue": {
+     "minutes": 32,
+     "miles": 21.8
+    },
+    "ula": {
+     "minutes": 55,
+     "miles": 40.5
+    },
+    "uah": {
+     "minutes": 20,
+     "miles": 13.4
+    },
+    "hudson": {
+     "minutes": 25,
+     "miles": 16.7
+    },
+    "adtran": {
+     "minutes": 24,
+     "miles": 16.5
+    },
+    "nasa": {
+     "minutes": 23,
+     "miles": 16.0
+    }
+   }
+  },
+  {
+   "name": "Mullins Bend",
+   "group": "Our community",
+   "origin": {
+    "query": "street=Stonycrossing Road&state=Alabama",
+    "lat": 34.8803639,
+    "lon": -86.5203856,
+    "osm": "way/241721488",
+    "display": "Stonycrossing Road, Madison County, Alabama, 35759, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 28,
+     "miles": 18.8
+    },
+    "gate1": {
+     "minutes": 36,
+     "miles": 21.3
+    },
+    "gate3": {
+     "minutes": 36,
+     "miles": 22.0
+    },
+    "gate7": {
+     "minutes": 36,
+     "miles": 23.4
+    },
+    "gate8": {
+     "minutes": 26,
+     "miles": 16.2
+    },
+    "gate10": {
+     "minutes": 27,
+     "miles": 16.9
+    },
+    "crp": {
+     "minutes": 30,
+     "miles": 19.8
+    },
+    "hsvhosp": {
+     "minutes": 23,
+     "miles": 13.5
+    },
+    "crestwood": {
+     "minutes": 28,
+     "miles": 15.1
+    },
+    "airport": {
+     "minutes": 35,
+     "miles": 25.1
+    },
+    "downtown": {
+     "minutes": 21,
+     "miles": 12.6
+    },
+    "mtm": {
+     "minutes": 44,
+     "miles": 29.9
+    },
+    "toyota": {
+     "minutes": 23,
+     "miles": 12.7
+    },
+    "polaris": {
+     "minutes": 40,
+     "miles": 29.3
+    },
+    "blue": {
+     "minutes": 37,
+     "miles": 24.7
+    },
+    "ula": {
+     "minutes": 60,
+     "miles": 43.3
+    },
+    "uah": {
+     "minutes": 26,
+     "miles": 16.3
+    },
+    "hudson": {
+     "minutes": 31,
+     "miles": 19.6
+    },
+    "adtran": {
+     "minutes": 30,
+     "miles": 19.4
+    },
+    "nasa": {
+     "minutes": 28,
+     "miles": 18.8
+    }
+   }
+  },
+  {
+   "name": "Sydney School Estates",
+   "group": "Our community",
+   "origin": {
+    "query": "street=Sydney School Way&state=Alabama",
+    "lat": 34.9778719,
+    "lon": -86.5633536,
+    "osm": "way/1468775244",
+    "display": "Sydney School Way, Madison County, Alabama, 35750, United States"
+   },
+   "to": {
+    "gate9": {
+     "minutes": 32,
+     "miles": 23.9
+    },
+    "gate1": {
+     "minutes": 40,
+     "miles": 26.4
+    },
+    "gate3": {
+     "minutes": 38,
+     "miles": 26.9
+    },
+    "gate7": {
+     "minutes": 40,
+     "miles": 28.5
+    },
+    "gate8": {
+     "minutes": 30,
+     "miles": 21.2
+    },
+    "gate10": {
+     "minutes": 31,
+     "miles": 22.0
+    },
+    "crp": {
+     "minutes": 32,
+     "miles": 23.2
+    },
+    "hsvhosp": {
+     "minutes": 26,
+     "miles": 19.4
+    },
+    "crestwood": {
+     "minutes": 31,
+     "miles": 21.5
+    },
+    "airport": {
+     "minutes": 39,
+     "miles": 30.2
+    },
+    "downtown": {
+     "minutes": 25,
+     "miles": 18.0
+    },
+    "mtm": {
+     "minutes": 48,
+     "miles": 35.0
+    },
+    "toyota": {
+     "minutes": 24,
+     "miles": 16.1
+    },
+    "polaris": {
+     "minutes": 44,
+     "miles": 34.4
+    },
+    "blue": {
+     "minutes": 41,
+     "miles": 29.8
+    },
+    "ula": {
+     "minutes": 64,
+     "miles": 48.4
+    },
+    "uah": {
+     "minutes": 29,
+     "miles": 21.4
+    },
+    "hudson": {
+     "minutes": 32,
+     "miles": 23.5
+    },
+    "adtran": {
+     "minutes": 31,
+     "miles": 22.7
+    },
+    "nasa": {
+     "minutes": 32,
+     "miles": 23.9
+    }
+   }
+  }
+ ],
+ "destination_snaps": [
+  {
+   "id": "gate9",
+   "snap_m": 0,
+   "road": "Rideout Road"
+  },
+  {
+   "id": "gate1",
+   "snap_m": 385.9199005,
+   "road": ""
+  },
+  {
+   "id": "gate3",
+   "snap_m": 0,
+   "road": "Redstone Road Southwest"
+  },
+  {
+   "id": "gate7",
+   "snap_m": 0,
+   "road": "Martin Road Southwest"
+  },
+  {
+   "id": "gate8",
+   "snap_m": 0,
+   "road": "Goss Road Southwest / Goss Road Southwest"
+  },
+  {
+   "id": "gate10",
+   "snap_m": 0,
+   "road": "Patton Road Southwest"
+  },
+  {
+   "id": "crp",
+   "snap_m": 7.832609828,
+   "road": ""
+  },
+  {
+   "id": "hsvhosp",
+   "snap_m": 17.15905332,
+   "road": "Gallatin Street Southwest"
+  },
+  {
+   "id": "crestwood",
+   "snap_m": 8.529725701,
+   "road": ""
+  },
+  {
+   "id": "airport",
+   "snap_m": 166.9290777,
+   "road": "Glenn Hearn Boulevard Southwest"
+  },
+  {
+   "id": "downtown",
+   "snap_m": 37.00418473,
+   "road": "West Side Square"
+  },
+  {
+   "id": "mtm",
+   "snap_m": 35.56205377,
+   "road": ""
+  },
+  {
+   "id": "toyota",
+   "snap_m": 152.9600396,
+   "road": ""
+  },
+  {
+   "id": "polaris",
+   "snap_m": 53.51286766,
+   "road": ""
+  },
+  {
+   "id": "blue",
+   "snap_m": 110.5637088,
+   "road": ""
+  },
+  {
+   "id": "ula",
+   "snap_m": 83.77339791,
+   "road": ""
+  },
+  {
+   "id": "uah",
+   "snap_m": 54.85793052,
+   "road": ""
+  },
+  {
+   "id": "hudson",
+   "snap_m": 10.43983534,
+   "road": "Genome Way"
+  },
+  {
+   "id": "adtran",
+   "snap_m": 67.1807884,
+   "road": ""
+  }
+ ],
+ "source_snaps": [
+  {
+   "name": "Downtown Huntsville",
+   "snap_m": 37.00418473,
+   "road": "West Side Square"
+  },
+  {
+   "name": "South Huntsville",
+   "snap_m": 53.25458359,
+   "road": ""
+  },
+  {
+   "name": "Hampton Cove",
+   "snap_m": 5.990470349,
+   "road": ""
+  },
+  {
+   "name": "Madison",
+   "snap_m": 27.58742467,
+   "road": ""
+  },
+  {
+   "name": "Harvest",
+   "snap_m": 3.565644314,
+   "road": "Wall Triana Highway"
+  },
+  {
+   "name": "Toney",
+   "snap_m": 9.794771976,
+   "road": "Old Railroad Bed Road"
+  },
+  {
+   "name": "Hazel Green",
+   "snap_m": 130.3062906,
+   "road": "Malta Drive"
+  },
+  {
+   "name": "Meridianville",
+   "snap_m": 3.017083651,
+   "road": ""
+  },
+  {
+   "name": "New Market",
+   "snap_m": 525.2621987,
+   "road": ""
+  },
+  {
+   "name": "Brownsboro",
+   "snap_m": 25.76797117,
+   "road": "Brownsboro Road"
+  },
+  {
+   "name": "Owens Cross Roads",
+   "snap_m": 4.680955092,
+   "road": "Old Hwy 431"
+  },
+  {
+   "name": "Athens",
+   "snap_m": 5.455141942,
+   "road": "Hobbs Street West"
+  },
+  {
+   "name": "Brier Fork Crossing",
+   "snap_m": 0,
+   "road": "Riverton Road"
+  },
+  {
+   "name": "Mullins Bend",
+   "snap_m": 0,
+   "road": "Stonycrossing Road"
+  },
+  {
+   "name": "Sydney School Estates",
+   "snap_m": 0.0913159258,
+   "road": "Sydney School Way"
+  }
+ ],
+ "request_url": "https://router.project-osrm.org/table/v1/driving/-86.5859011,34.729847;-86.5763951,34.6423389;-86.4816604,34.6588837;-86.7430313,34.7009668;-86.7491214,34.8558725;-86.7335699,34.8981438;-86.5667594,34.9264338;-86.5713609,34.8703223;-86.4150422,34.895762;-86.443044,34.7492568;-86.4588768,34.5881461;-86.9711698,34.8045487;-86.4854537,34.8228797;-86.5203856,34.8803639;-86.5633536,34.9778719;-86.6720757,34.6859872;-86.6067048,34.6577766;-86.588944,34.6171571;-86.7118247,34.6450887;-86.6291365,34.6984077;-86.627803,34.6856291;-86.6835471,34.725833;-86.5809968,34.7205286;-86.5727494,34.694121;-86.7750132,34.647108;-86.5859011,34.729847;-86.8456873,34.6816315;-86.638795,34.8299507;-86.85293,34.6523378;-86.7613652,34.6517164;-87.0752294,34.6303692;-86.6409329,34.7257273;-86.69005,34.724138;-86.679096,34.7254031?sources=0;1;2;3;4;5;6;7;8;9;10;11;12;13;14&destinations=15;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33&annotations=duration,distance"
+}

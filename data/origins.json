@@ -1,0 +1,108 @@
+{
+ "Downtown Huntsville": {
+  "query": "Huntsville, Madison County, Alabama",
+  "lat": 34.729847,
+  "lon": -86.5859011,
+  "osm": "relation/110673",
+  "display": "Huntsville, Madison County, Alabama, United States"
+ },
+ "South Huntsville": {
+  "query": "Grissom High School, Huntsville, Alabama",
+  "lat": 34.6423389,
+  "lon": -86.5763951,
+  "osm": "relation/18498994",
+  "display": "Virgil I. Grissom High School, Meadowbrook Drive Southwest, Hillwood, Huntsville, Madison County, Alabama, 35803, United States"
+ },
+ "Hampton Cove": {
+  "query": "Hampton Cove Way, Alabama",
+  "lat": 34.805074,
+  "lon": -87.2191012,
+  "osm": "way/7791146",
+  "display": "Hampton Cove Way, Limestone County, Alabama, United States"
+ },
+ "Madison": {
+  "query": "Madison City Hall, Alabama",
+  "lat": 34.7009668,
+  "lon": -86.7430313,
+  "osm": "way/475675489",
+  "display": "Madison City Hall, 100, Hughes Road, Brentwood, Madison, Madison County, Alabama, 35758, United States"
+ },
+ "Harvest": {
+  "query": "Harvest, Alabama",
+  "lat": 34.8558725,
+  "lon": -86.7491214,
+  "osm": "relation/17036801",
+  "display": "Harvest, Madison County, Alabama, United States"
+ },
+ "Hazel Green": {
+  "query": "Hazel Green, Alabama",
+  "lat": 34.9264338,
+  "lon": -86.5667594,
+  "osm": "relation/17036840",
+  "display": "Hazel Green, Madison County, Alabama, 35750, United States"
+ },
+ "Meridianville": {
+  "query": "Meridianville, Alabama",
+  "lat": 34.8703223,
+  "lon": -86.5713609,
+  "osm": "relation/17042382",
+  "display": "Meridianville, Madison County, Alabama, 35759, United States"
+ },
+ "New Market": {
+  "query": "New Market, Alabama",
+  "lat": 34.895762,
+  "lon": -86.4150422,
+  "osm": "relation/17043147",
+  "display": "New Market, Madison County, Alabama, United States"
+ },
+ "Toney": {
+  "query": "Toney, Alabama",
+  "lat": 34.8981438,
+  "lon": -86.7335699,
+  "osm": "node/153568522",
+  "display": "Toney, Madison County, Alabama, 35773, United States"
+ },
+ "Brownsboro": {
+  "query": "Brownsboro, Alabama",
+  "lat": 34.7492568,
+  "lon": -86.443044,
+  "osm": "node/153384789",
+  "display": "Brownsboro, Madison County, Alabama, 35748, United States"
+ },
+ "Owens Cross Roads": {
+  "query": "Owens Cross Roads, Alabama",
+  "lat": 34.5881461,
+  "lon": -86.4588768,
+  "osm": "relation/110640",
+  "display": "Owens Cross Roads, Madison County, Alabama, United States"
+ },
+ "Athens": {
+  "query": "Athens, Limestone County, Alabama",
+  "lat": 34.8045487,
+  "lon": -86.9711698,
+  "osm": "relation/110976",
+  "display": "Athens, Limestone County, Alabama, 35613, United States"
+ },
+ "Brier Fork Crossing": null,
+ "Mullins Bend": {
+  "query": "street=Stonycrossing Road&state=Alabama",
+  "lat": 34.8803639,
+  "lon": -86.5203856,
+  "osm": "way/241721488",
+  "display": "Stonycrossing Road, Madison County, Alabama, 35759, United States"
+ },
+ "Sydney School Estates": {
+  "query": "street=Sydney School Way&state=Alabama",
+  "lat": 34.9778719,
+  "lon": -86.5633536,
+  "osm": "way/1468775244",
+  "display": "Sydney School Way, Madison County, Alabama, 35750, United States"
+ },
+ "Cummings Research Park": {
+  "query": "Cummings Research Park, Huntsville, Alabama",
+  "lat": 34.725833,
+  "lon": -86.6835471,
+  "osm": "relation/18502557",
+  "display": "Cummings Research Park, Old Madison Pike Northwest, Elko, Huntsville, Madison County, Alabama, 35809, United States"
+ }
+}
