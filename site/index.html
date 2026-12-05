@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huntsville Area Commute Calculator | Drive Times to Work</title>
+<meta name="description" content="See about how long the drive is from Madison, Harvest, Hazel Green and other North Alabama areas to Redstone Arsenal gates, hospitals, Toyota, Polaris and other major employers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23012B5D%27/%3E%3Cpath d=%27M7 22l6-9 4 5 3-4 5 8z%27 fill=%27%23D2B593%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <p class="eyebrow">The Nicolaou Group &middot; Capstone Realty</p>
+    <h1>Huntsville Area Commute Calculator</h1>
+    <p class="lede">Moving to North Alabama for a new job? Pick where you might live and where you will be working to see about how long the drive is.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section id="hsv-commute" class="card" aria-label="Commute calculator">
+    <div class="field">
+      <label for="hc-from">Where are you thinking of living?</label>
+      <select id="hc-from"></select>
+    </div>
+    <div class="field">
+      <label for="hc-to">Where will you be working?</label>
+      <select id="hc-to"></select>
+    </div>
+    <div class="result" aria-live="polite">
+      <div class="big" id="hc-time"></div>
+      <div class="sub" id="hc-dist"></div>
+      <div class="hours" id="hc-hours"></div>
+    </div>
+    <noscript><p class="sub">This calculator needs JavaScript to look up drive times.</p></noscript>
+    <a class="cta" href="https://hsvnewhomes.com/relocating-to-huntsville-redstone-arsenal" target="_blank" rel="noopener">Read the relocation guide</a>
+  </section>
+
+  <section class="notes" aria-label="About these estimates">
+    <h2>About these estimates</h2>
+    <ul>
+      <li><strong>Free-flow driving only.</strong> Times assume typical driving with no traffic. Rush hour, weather, road work and, for Redstone, the wait at the gate can add real time.</li>
+      <li><strong>One point per place.</strong> Each area and each workplace is measured from a single reference point, so your exact street and building will differ.</li>
+      <li><strong>Gate hours can change.</strong> They come from the <a href="https://home.army.mil/redstone/about/Garrison/DES/physical-security/access-control" target="_blank" rel="noopener">official Redstone Arsenal gate page</a>. Check it before you count on a gate.</li>
+    </ul>
+    <p class="data-date">Drive times calculated Oct 16, 2026. Gate hours checked Oct 15, 2026.</p>
+    <p class="attrib">Routing by <a href="https://project-osrm.org" target="_blank" rel="noopener">OSRM</a>. Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</p>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap"><a href="https://hsvnewhomes.com" target="_blank" rel="noopener">hsvnewhomes.com</a> &middot; Open source under the MIT license</div>
+</footer>
+<script>
+var D = {"gates":[{"id":"gate9","label":"Gate 9, Rideout Road (main gate, 24/7)","hours":"Open 24/7. Visitor Control Center on the way in, 7 a.m. to 3 p.m. Mon to Fri, closed federal holidays.","group":"Redstone Arsenal gates"},{"id":"gate1","label":"Gate 1, Martin Road East","hours":"Opens 5:30 a.m.; outbound only 1:30 to 9 p.m., Mon to Fri; closed federal holidays.","group":"Redstone Arsenal gates"},{"id":"gate3","label":"Gate 3, Redstone Road","hours":"5:30 a.m. to 1:30 p.m., then outbound only 1:30 to 9 p.m., Mon to Fri; closed federal holidays.","group":"Redstone Arsenal gates"},{"id":"gate7","label":"Gate 7, Martin Road West","hours":"5:30 a.m. to 1:30 p.m., then outbound only 1:30 to 9 p.m., Mon to Fri; closed federal holidays.","group":"Redstone Arsenal gates"},{"id":"gate8","label":"Gate 8, Goss Road","hours":"1:45 to 9 p.m. Mon to Fri; 5:30 a.m. to 9 p.m. Sat and Sun.","group":"Redstone Arsenal gates"},{"id":"gate10","label":"Gate 10, Patton Road","hours":"5:30 a.m. to 9 p.m., Mon to Fri; closed federal holidays.","group":"Redstone Arsenal gates"},{"id":"nasa","label":"NASA Marshall Space Flight Center (via Gate 9)","hours":"Open 24/7. Visitor Control Center on the way in, 7 a.m. to 3 p.m. Mon to Fri, closed federal holidays. Time shown is to Gate 9; add the drive on post to your building.","group":"Redstone Arsenal gates"},{"id":"crp","label":"Cummings Research Park","hours":"","group":"Major employers"},{"id":"hsvhosp","label":"Huntsville Hospital (main campus)","hours":"","group":"Medical"},{"id":"crestwood","label":"Crestwood Medical Center","hours":"","group":"Medical"},{"id":"airport","label":"Huntsville International Airport","hours":"","group":"Travel and downtown"},{"id":"downtown","label":"Downtown Huntsville","hours":"","group":"Travel and downtown"},{"id":"mtm","label":"Mazda Toyota Manufacturing (Limestone County)","hours":"","group":"Major employers"},{"id":"toyota","label":"Toyota Alabama engine plant (North Huntsville)","hours":"","group":"Major employers"},{"id":"polaris","label":"Polaris (Huntsville plant)","hours":"","group":"Major employers"},{"id":"blue","label":"Blue Origin engine factory","hours":"","group":"Major employers"},{"id":"ula","label":"ULA rocket factory, Decatur","hours":"","group":"Major employers"},{"id":"uah","label":"University of Alabama in Huntsville","hours":"","group":"Major employers"},{"id":"hudson","label":"HudsonAlpha Institute for Biotechnology","hours":"","group":"Major employers"},{"id":"adtran","label":"Adtran headquarters","hours":"","group":"Major employers"}],"rows":[{"n":"Downtown Huntsville","g":"Area","t":{"gate9":[11,7.6],"gate1":[19,10.1],"gate3":[17,9.4],"gate7":[19,12.2],"gate8":[9,4.9],"gate10":[10,5.7],"crp":[13,8.6],"hsvhosp":[2,0.9],"crestwood":[7,3.0],"airport":[18,13.9],"downtown":[0,0.0],"mtm":[27,18.7],"toyota":[20,9.5],"polaris":[23,18.1],"blue":[20,13.4],"ula":[43,32.1],"uah":[8,5.0],"hudson":[13,8.4],"adtran":[12,8.2],"nasa":[11,7.6]}},{"n":"South Huntsville","g":"Area","t":{"gate9":[21,12.7],"gate1":[19,8.7],"gate3":[5,2.4],"gate7":[26,12.8],"gate8":[15,7.5],"gate10":[16,8.3],"crp":[23,13.7],"hsvhosp":[13,7.0],"crestwood":[11,4.8],"airport":[28,18.9],"downtown":[14,7.5],"mtm":[37,23.8],"toyota":[30,15.8],"polaris":[33,23.1],"blue":[30,18.5],"ula":[53,37.1],"uah":[19,10.1],"hudson":[24,13.4],"adtran":[23,13.2],"nasa":[21,12.7]}},{"n":"Hampton Cove","g":"Area","t":{"gate9":[24,14.9],"gate1":[31,16.9],"gate3":[21,10.9],"gate7":[31,19.5],"gate8":[21,11.7],"gate10":[22,12.5],"crp":[26,15.9],"hsvhosp":[13,8.0],"crestwood":[15,7.6],"airport":[31,21.2],"downtown":[15,8.7],"mtm":[40,26.0],"toyota":[33,18.1],"polaris":[36,25.4],"blue":[33,20.8],"ula":[56,39.4],"uah":[21,12.4],"hudson":[26,15.7],"adtran":[25,15.5],"nasa":[24,14.9]}},{"n":"Madison","g":"Area","t":{"gate9":[12,6.8],"gate1":[23,12.2],"gate3":[29,19.2],"gate7":[11,6.1],"gate8":[15,9.7],"gate10":[16,10.4],"crp":[10,4.7],"hsvhosp":[17,11.7],"crestwood":[21,13.8],"airport":[10,5.5],"downtown":[16,11.3],"mtm":[17,8.8],"toyota":[24,14.1],"polaris":[16,9.7],"blue":[10,4.8],"ula":[35,23.7],"uah":[14,8.1],"hudson":[10,4.6],"adtran":[12,5.3],"nasa":[12,6.8]}},{"n":"Harvest","g":"Area","t":{"gate9":[20,14.8],"gate1":[31,20.6],"gate3":[36,23.0],"gate7":[28,19.5],"gate8":[23,14.6],"gate10":[24,15.4],"crp":[18,12.8],"hsvhosp":[25,15.5],"crestwood":[29,17.6],"airport":[27,21.2],"downtown":[23,14.6],"mtm":[33,17.7],"toyota":[18,11.3],"polaris":[33,25.4],"blue":[28,14.6],"ula":[52,39.4],"uah":[21,13.7],"hudson":[19,13.2],"adtran":[17,12.4],"nasa":[20,14.8]}},{"n":"Toney","g":"Area","t":{"gate9":[21,16.0],"gate1":[33,21.8],"gate3":[38,24.2],"gate7":[30,20.7],"gate8":[24,15.8],"gate10":[25,16.6],"crp":[20,14.0],"hsvhosp":[26,16.6],"crestwood":[30,18.7],"airport":[29,22.4],"downtown":[25,15.8],"mtm":[38,27.2],"toyota":[19,9.9],"polaris":[34,26.6],"blue":[31,21.9],"ula":[54,40.6],"uah":[22,14.8],"hudson":[20,14.4],"adtran":[19,13.5],"nasa":[21,16.0]}},{"n":"Hazel Green","g":"Area","t":{"gate9":[28,20.3],"gate1":[35,22.8],"gate3":[34,23.3],"gate7":[35,24.9],"gate8":[26,17.7],"gate10":[27,18.4],"crp":[27,19.6],"hsvhosp":[22,15.8],"crestwood":[27,17.9],"airport":[35,26.6],"downtown":[21,14.4],"mtm":[44,31.4],"toyota":[20,12.5],"polaris":[40,30.8],"blue":[37,26.2],"ula":[59,44.8],"uah":[25,17.8],"hudson":[28,19.9],"adtran":[27,19.1],"nasa":[28,20.3]}},{"n":"Meridianville","g":"Area","t":{"gate9":[21,16.1],"gate1":[29,18.6],"gate3":[28,19.1],"gate7":[29,20.7],"gate8":[19,13.4],"gate10":[20,14.2],"crp":[21,15.3],"hsvhosp":[16,11.5],"crestwood":[20,13.6],"airport":[28,22.3],"downtown":[14,10.2],"mtm":[37,27.2],"toyota":[14,8.2],"polaris":[33,26.6],"blue":[30,21.9],"ula":[53,40.5],"uah":[19,13.5],"hudson":[22,15.7],"adtran":[20,14.8],"nasa":[21,16.1]}},{"n":"New Market","g":"Area","t":{"gate9":[38,24.1],"gate1":[45,26.6],"gate3":[46,27.2],"gate7":[45,28.7],"gate8":[36,21.4],"gate10":[37,22.2],"crp":[40,25.1],"hsvhosp":[32,18.7],"crestwood":[37,20.4],"airport":[45,30.3],"downtown":[30,17.8],"mtm":[54,35.2],"toyota":[38,20.1],"polaris":[50,34.6],"blue":[47,29.9],"ula":[69,48.5],"uah":[35,21.5],"hudson":[40,24.8],"adtran":[39,24.6],"nasa":[38,24.1]}},{"n":"Brownsboro","g":"Area","t":{"gate9":[22,16.9],"gate1":[29,19.4],"gate3":[29,20.0],"gate7":[29,21.5],"gate8":[19,14.2],"gate10":[20,15.0],"crp":[24,17.9],"hsvhosp":[16,11.6],"crestwood":[21,13.2],"airport":[28,23.1],"downtown":[14,10.6],"mtm":[37,28.0],"toyota":[28,16.3],"polaris":[34,27.4],"blue":[30,22.7],"ula":[53,41.4],"uah":[19,14.3],"hudson":[24,17.6],"adtran":[23,17.4],"nasa":[22,16.9]}},{"n":"Owens Cross Roads","g":"Area","t":{"gate9":[31,20.7],"gate1":[38,22.7],"gate3":[28,16.6],"gate7":[39,25.3],"gate8":[28,17.5],"gate10":[29,18.3],"crp":[33,21.7],"hsvhosp":[20,13.7],"crestwood":[23,13.3],"airport":[38,27.0],"downtown":[22,14.5],"mtm":[47,31.8],"toyota":[40,23.8],"polaris":[43,31.2],"blue":[40,26.5],"ula":[63,45.2],"uah":[28,18.1],"hudson":[33,21.4],"adtran":[32,21.2],"nasa":[31,20.7]}},{"n":"Athens","g":"Area","t":{"gate9":[33,22.7],"gate1":[45,28.5],"gate3":[51,32.8],"gate7":[36,27.0],"gate8":[37,24.1],"gate10":[38,24.8],"crp":[31,20.0],"hsvhosp":[39,25.3],"crestwood":[43,27.4],"airport":[30,23.5],"downtown":[38,24.4],"mtm":[23,13.5],"toyota":[40,25.4],"polaris":[25,15.2],"blue":[33,23.8],"ula":[34,21.5],"uah":[33,21.4],"hudson":[31,19.5],"adtran":[31,20.3],"nasa":[33,22.7]}},{"n":"Brier Fork Crossing","g":"Our community","t":{"gate9":[23,16.0],"gate1":[31,18.5],"gate3":[31,19.1],"gate7":[31,20.6],"gate8":[21,13.3],"gate10":[22,14.1],"crp":[25,17.0],"hsvhosp":[17,10.7],"crestwood":[22,12.3],"airport":[30,22.2],"downtown":[15,9.7],"mtm":[39,27.1],"toyota":[23,12.0],"polaris":[35,26.5],"blue":[32,21.8],"ula":[55,40.5],"uah":[20,13.4],"hudson":[25,16.7],"adtran":[24,16.5],"nasa":[23,16.0]}},{"n":"Mullins Bend","g":"Our community","t":{"gate9":[28,18.8],"gate1":[36,21.3],"gate3":[36,22.0],"gate7":[36,23.4],"gate8":[26,16.2],"gate10":[27,16.9],"crp":[30,19.8],"hsvhosp":[23,13.5],"crestwood":[28,15.1],"airport":[35,25.1],"downtown":[21,12.6],"mtm":[44,29.9],"toyota":[23,12.7],"polaris":[40,29.3],"blue":[37,24.7],"ula":[60,43.3],"uah":[26,16.3],"hudson":[31,19.6],"adtran":[30,19.4],"nasa":[28,18.8]}},{"n":"Sydney School Estates","g":"Our community","t":{"gate9":[32,23.9],"gate1":[40,26.4],"gate3":[38,26.9],"gate7":[40,28.5],"gate8":[30,21.2],"gate10":[31,22.0],"crp":[32,23.2],"hsvhosp":[26,19.4],"crestwood":[31,21.5],"airport":[39,30.2],"downtown":[25,18.0],"mtm":[48,35.0],"toyota":[24,16.1],"polaris":[44,34.4],"blue":[41,29.8],"ula":[64,48.4],"uah":[29,21.4],"hudson":[32,23.5],"adtran":[31,22.7],"nasa":[32,23.9]}}]};
+(function () {
+  var from = document.getElementById('hc-from');
+  var to = document.getElementById('hc-to');
+  var timeEl = document.getElementById('hc-time');
+  var distEl = document.getElementById('hc-dist');
+  var hoursEl = document.getElementById('hc-hours');
+
+  function addGroup(select, label, items) {
+    var og = document.createElement('optgroup');
+    og.label = label;
+    items.forEach(function (item) {
+      var o = document.createElement('option');
+      o.value = item.value;
+      o.textContent = item.text;
+      og.appendChild(o);
+    });
+    select.appendChild(og);
+  }
+
+  var originGroups = {};
+  D.rows.forEach(function (r, i) {
+    (originGroups[r.g] = originGroups[r.g] || []).push({ value: i, text: r.n });
+  });
+  Object.keys(originGroups).forEach(function (g) {
+    addGroup(from, g === 'Area' ? 'Areas' : 'Our communities', originGroups[g]);
+  });
+
+  var destGroups = {}, destOrder = [];
+  D.gates.forEach(function (g) {
+    if (!destGroups[g.group]) { destGroups[g.group] = []; destOrder.push(g.group); }
+    destGroups[g.group].push({ value: g.id, text: g.label });
+  });
+  destOrder.forEach(function (g) { addGroup(to, g, destGroups[g]); });
+
+  function update() {
+    var r = D.rows[from.value];
+    var g = D.gates.filter(function (x) { return x.id === to.value; })[0];
+    var v = r.t[g.id];
+    if (v[1] < 1) {
+      timeEl.textContent = 'Right there';
+      distEl.textContent = r.n + ' and ' + g.label + ' are in the same area';
+      hoursEl.textContent = '';
+      return;
+    }
+    timeEl.textContent = 'About ' + v[0] + ' minutes';
+    distEl.textContent = v[1] + ' miles from ' + r.n + ' to ' +
+      g.label.replace(' (main gate, 24/7)', '') + ', with no traffic';
+    hoursEl.textContent = g.hours ? 'Gate hours: ' + g.hours : '';
+  }
+
+  from.addEventListener('change', update);
+  to.addEventListener('change', update);
+  update();
+})();
+
+</script>
+</body>
+</html>

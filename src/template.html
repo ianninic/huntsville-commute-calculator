@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huntsville Area Commute Calculator | Drive Times to Work</title>
+<meta name="description" content="See about how long the drive is from Madison, Harvest, Hazel Green and other North Alabama areas to Redstone Arsenal gates, hospitals, Toyota, Polaris and other major employers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23012B5D%27/%3E%3Cpath d=%27M7 22l6-9 4 5 3-4 5 8z%27 fill=%27%23D2B593%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <p class="eyebrow">The Nicolaou Group &middot; Capstone Realty</p>
+    <h1>Huntsville Area Commute Calculator</h1>
+    <p class="lede">Moving to North Alabama for a new job? Pick where you might live and where you will be working to see about how long the drive is.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section id="hsv-commute" class="card" aria-label="Commute calculator">
+    <div class="field">
+      <label for="hc-from">Where are you thinking of living?</label>
+      <select id="hc-from"></select>
+    </div>
+    <div class="field">
+      <label for="hc-to">Where will you be working?</label>
+      <select id="hc-to"></select>
+    </div>
+    <div class="result" aria-live="polite">
+      <div class="big" id="hc-time"></div>
+      <div class="sub" id="hc-dist"></div>
+      <div class="hours" id="hc-hours"></div>
+    </div>
+    <noscript><p class="sub">This calculator needs JavaScript to look up drive times.</p></noscript>
+    <a class="cta" href="https://hsvnewhomes.com/relocating-to-huntsville-redstone-arsenal" target="_blank" rel="noopener">Read the relocation guide</a>
+  </section>
+
+  <section class="notes" aria-label="About these estimates">
+    <h2>About these estimates</h2>
+    <ul>
+      <li><strong>Free-flow driving only.</strong> Times assume typical driving with no traffic. Rush hour, weather, road work and, for Redstone, the wait at the gate can add real time.</li>
+      <li><strong>One point per place.</strong> Each area and each workplace is measured from a single reference point, so your exact street and building will differ.</li>
+      <li><strong>Gate hours can change.</strong> They come from the <a href="https://home.army.mil/redstone/about/Garrison/DES/physical-security/access-control" target="_blank" rel="noopener">official Redstone Arsenal gate page</a>. Check it before you count on a gate.</li>
+    </ul>
+    <p class="data-date">Drive times calculated {{DATA_DATE}}. Gate hours checked {{HOURS_DATE}}.</p>
+    <p class="attrib">Routing by <a href="https://project-osrm.org" target="_blank" rel="noopener">OSRM</a>. Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</p>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap"><a href="https://hsvnewhomes.com" target="_blank" rel="noopener">hsvnewhomes.com</a> &middot; Open source under the MIT license</div>
+</footer>
+<script>
+var D = {{DATA_JSON}};
+{{APP_JS}}
+</script>
+</body>
+</html>
