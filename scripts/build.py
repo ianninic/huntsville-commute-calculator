@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the static site (site/index.html + styles.css) from data/commute-data.json and src/."""
+
 import csv
 import json
 import shutil
@@ -12,7 +13,9 @@ OUT = ROOT / "site"
 data = json.loads((ROOT / "data" / "commute-data.json").read_text())
 
 slim = {
-    "gates": [{k: g[k] for k in ("id", "label", "hours", "group")} for g in data["gates"]],
+    "gates": [
+        {k: g[k] for k in ("id", "label", "hours", "group")} for g in data["gates"]
+    ],
     "rows": [
         {
             "n": r["name"],

@@ -5,6 +5,7 @@ Origins are rows[].origin and destinations are gates[] (lat/lon) in the same fil
 Times are free-flow estimates for the car profile. Be gentle with the demo server:
 one table request per run. Review the diff before committing, then run scripts/build.py.
 """
+
 import json
 import urllib.request
 from datetime import datetime
@@ -25,7 +26,9 @@ url = (
     f"&destinations={';'.join(map(str, range(n_src, n_src + n_dst)))}"
     "&annotations=duration,distance"
 )
-req = urllib.request.Request(url, headers={"User-Agent": "huntsville-commute-calculator (github.com/ianninic)"})
+req = urllib.request.Request(
+    url, headers={"User-Agent": "huntsville-commute-calculator (github.com/ianninic)"}
+)
 res = json.load(urllib.request.urlopen(req, timeout=60))
 
 for i, row in enumerate(d["rows"]):

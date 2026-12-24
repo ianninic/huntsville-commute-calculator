@@ -7,9 +7,7 @@ Drive-time estimates from Huntsville-area neighborhoods to Redstone Arsenal gate
 
 ![The calculator picking a home area and a workplace](docs/screenshots/demo.gif)
 
-**Live demo:** https://commute.hsvnewhomes.com
-
-The same calculator runs as a public tool on [hsvnewhomes.com](https://hsvnewhomes.com/redstone-commute-calculator), the site for The Nicolaou Group at Capstone Realty.
+**Live demo:** [hsvnewhomes.com/redstone-commute-calculator](https://hsvnewhomes.com/redstone-commute-calculator), on the site for The Nicolaou Group at Capstone Realty.
 
 ## What it does
 

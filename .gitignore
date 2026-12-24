@@ -10,3 +10,4 @@ __pycache__/
 *.bak-*
 # stray local build output (the published build lives in site/)
 dist/
+.ruff_cache/
