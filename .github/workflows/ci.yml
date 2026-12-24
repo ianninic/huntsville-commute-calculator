@@ -19,8 +19,9 @@ jobs:
         run: python scripts/build.py
       - name: Fail if the committed site is out of date
         run: git diff --exit-code -- site data/commute-table.csv
+      # home.army.mil returns 200 but omits its intermediate certificate, so link checkers report an untrusted chain.
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-retries 2 --accept "200..=299,403,429" README.md site/index.html
+          args: --no-progress --max-retries 2 --accept "200..=299,403,429" --exclude "home\.army\.mil" README.md site/index.html
           fail: true
